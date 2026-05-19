@@ -1,0 +1,13 @@
+# 论文下载根目录
+download_dir: "papers"
+
+# 数据库文件路径（记录已下载论文，避免重复下载）
+db_path: "papers_db.json"
+
+# arXiv 配置
+arxiv:
+  download_subdir: "arxiv_papers"
+
+# Semantic Scholar 配置
+semantic_scholar:
+  download_subdir: "semantic_scholar_papers"
